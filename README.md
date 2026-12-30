@@ -1,4 +1,4 @@
-﻿# UD4M Proposal Studio 14.0.0
+# UD4M Proposal Studio 14.0.1
 사내 배포용 · UD4M PPT 01 v14 · Codex
 
 ## 어떤 경로를 쓰면 되나요?
@@ -9,7 +9,7 @@
 
 ## 1. 직원이 회사 목록에서 설치하기
 
-회사 계정으로 대상 워크스페이스에 로그인합니다. 플러그인 디렉터리에서 회사 이름을 선택하고 **UD4M Proposal Studio**를 검색해 Install을 누릅니다. 새 Codex 채팅에서 플러그인을 선택하고 제안서 원고를 첨부하세요. 회사 목록에서 설치했다면 로컬 ZIP은 필요 없습니다.
+회사 계정으로 대상 워크스페이스에 로그인합니다. 플러그인 디렉터리에서 회사 이름을 선택하고 **UD4M Proposal Studio**를 검색해 Install을 누릅니다. 새 Codex 채팅에서 /ppt로 검색해 PPT · UD4M 제안서 제작을 선택하고 제안서 원고를 첨부하세요. 회사 목록에서 설치했다면 로컬 ZIP은 필요 없습니다.
 
 > UD4M Proposal Studio로 첨부 자료를 Type C 연구 제안서로 만들어 줘. 원문 예산과 기간을 유지하고 편집 가능한 PPTX로 저장해 줘. 행간과 마지막 문의 장도 검사해 줘.
 
@@ -30,7 +30,7 @@ codex plugin add ud4m-proposal-studio@ud4m-team
 codex plugin list --marketplace ud4m-team --json
 ```
 
-목록에 version 14.0.0, installed true, enabled true가 표시되면 설치된 상태입니다. 이미 등록된 목록이면 첫 명령을 생략하세요. 다른 경로의 동명 목록이 있으면 먼저 `codex plugin marketplace list`로 경로를 확인하세요. 기존 독립 스킬과 중복되는 경우 플러그인의 이름을 명시해 선택하고 동작을 확인한 다음 기존 스킬만 비활성화하세요.
+목록에 version 14.0.1, installed true, enabled true가 표시되면 설치된 상태입니다. 이미 등록된 목록이면 첫 명령을 생략하세요. 다른 경로의 동명 목록이 있으면 먼저 `codex plugin marketplace list`로 경로를 확인하세요. 기존 독립 스킬과 중복되는 경우 플러그인의 이름을 명시해 선택하고 동작을 확인한 다음 기존 스킬만 비활성화하세요.
 
 ## 3. 관리자 직접 게시
 

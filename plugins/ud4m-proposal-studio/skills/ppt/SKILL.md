@@ -1,9 +1,9 @@
 ---
-name: artifact-template-ud4m-ppt-01
-description: "Create a presentation using the UD4M PPT 01 · 제안서 template and its retained reference file. Use when the user selects this template, names UD4M PPT 01 · 제안서, or explicitly invokes $artifact-template-ud4m-ppt-01. 유디포엠의 사업·연구개발 제안서를 만들거나 UD4M PPT 01로 정리할 때 사용한다. 첨부 자료에서 발주처를 판별해 공식 CI·로고 색과 사업별 사진을 적용한다. 기본 Type A, 레퍼런스 7번 Type B Gradient Pitch, 국내 연구제안서 Type C Research Blocks를 지원한다. 공통 타이포그래피, 목차, 장별 간지, 머리글과 바닥글, 자동 쪽 번호, 시연 영상 자리 및 편집형 차트를 유지한다."
+name: ppt
+description: "Create a presentation using the PPT · UD4M 제안서 제작 template and its retained reference file. Use when the user selects this template, names PPT · UD4M 제안서 제작, or explicitly invokes $ppt. 유디포엠의 사업·연구개발 제안서를 만들거나 UD4M PPT 01로 정리할 때 사용한다. 첨부 자료에서 발주처를 판별해 공식 CI·로고 색과 사업별 사진을 적용한다. 기본 Type A, 레퍼런스 7번 Type B Gradient Pitch, 국내 연구제안서 Type C Research Blocks를 지원한다. 공통 타이포그래피, 목차, 장별 간지, 머리글과 바닥글, 자동 쪽 번호, 시연 영상 자리 및 편집형 차트를 유지한다."
 ---
 
-# UD4M PPT 01 · 제안서
+# PPT · UD4M 제안서 제작
 
 ## 공통 규격을 먼저 읽는다
 
