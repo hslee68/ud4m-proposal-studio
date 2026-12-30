@@ -8,7 +8,7 @@ if errorlevel 1 (
  echo Codex CLI not found. See README.md.
  goto error
 )
-echo Installing UD4M Proposal Studio v15.1.0 from %CD%
+echo Installing UD4M Proposal Studio v15.2.0 from %CD%
 echo Keep this directory in place after installation.
 call codex plugin marketplace add "%CD%"
 if errorlevel 1 goto error

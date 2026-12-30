@@ -1,4 +1,6 @@
-# UD4M Proposal Studio 15.1.0
+# UD4M Proposal Studio 15.2.0
+
+설치 후 새 채팅의 + 메뉴에 스킬이 보이면 PPT · UD4M 제안서 제작을 선택하세요. 선택한 뒤에는 $ 명령을 다시 쓸 필요 없이 자료와 타입만 보내세요. ZIP 다운로드만으로는 설치되지 않습니다.
 
 [직원용 설치 및 한 글자 사용법](PROMPT.md)
 
@@ -8,7 +10,7 @@ Git과 Codex CLI가 있는 Windows에서 압축을 풀고 Setup-GitHub-Windows.c
 
 > $ud4m-proposal-studio:ppt C
 
-제작에는 Python 3와 lxml이 필요하다. Codex 제공 환경에서 먼저 확인한다. PowerPoint에서 같은 모양을 보려면 Pretendard 글꼴을 설치한다. 별도 설치한 예전 개인용 ppt 스킬과 구분한다.
+제작에는 Python 3.10 이상과 lxml, Pillow이 필요하다. Codex 제공 환경에서 먼저 확인한다. PowerPoint에서 같은 모양을 보려면 Pretendard 글꼴을 설치한다. 별도 설치한 예전 개인용 ppt 스킬과 구분한다.
 
 ## 수동 설치
 
