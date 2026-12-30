@@ -1,0 +1,19 @@
+{
+  "name": "ud4m-proposal-studio",
+  "version": "14.0.0",
+  "description": "유디포엠의 Type A·B·C 템플릿을 사용해 편집 가능한 사업·연구 제안서와 발표 자료를 제작하고 검수합니다.",
+  "author": {
+    "name": "UD4M"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "UD4M Proposal Studio",
+    "shortDescription": "유디포엠 제안서 제작과 검수 · Type A, B, C",
+    "brandColor": "#1476FF",
+    "defaultPrompt": [
+      "첨부 자료를 Type A 사업 제안서로 만들어 주세요.",
+      "첨부 자료를 Type B 발표용 PPTX로 만들어 주세요.",
+      "첨부 자료로 Type C 연구 제안서를 만들고 행간과 마지막 장을 확인해 주세요."
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+interface:
+  display_name: "UD4M PPT 01 · 제안서"
+  short_description: "발주처 CI와 사업별 이미지를 적용하는 UD4M 제안서"
+  icon_large: "./assets/preview.png"
+  default_prompt: "$artifact-template-ud4m-ppt-01 첨부 자료에서 발주처와 사업을 파악하고 브랜드 색과 사진을 맞춰줘. 목차, 간지, 머리글, 바닥글, 쪽 번호와 시연 페이지를 포함한 편집형 제안서로 만들어줘."
+  brand_color: "#1476FF"
+policy:
+  allow_implicit_invocation: true

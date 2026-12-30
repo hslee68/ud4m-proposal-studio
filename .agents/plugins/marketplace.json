@@ -1,0 +1,20 @@
+{
+  "name": "ud4m-team",
+  "interface": {
+    "displayName": "UD4M Team"
+  },
+  "plugins": [
+    {
+      "name": "ud4m-proposal-studio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ud4m-proposal-studio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
