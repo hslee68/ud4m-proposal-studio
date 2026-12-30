@@ -17,7 +17,7 @@ call codex plugin add ud4m-proposal-studio@ud4m-team
 if errorlevel 1 goto error
 call codex plugin list --marketplace ud4m-team
 if errorlevel 1 goto error
-echo Check version 15.0.0 or newer. Restart Codex and open a new chat.
+echo Check version 15.0.1 or newer. Restart Codex and open a new chat.
 if not defined UD4M_TEST pause
 exit /b 0
 :conflict

@@ -1,4 +1,6 @@
-# UD4M Proposal Studio 15.0.0
+# UD4M Proposal Studio 15.0.1
+
+[직원용 제작 프롬프트](PROMPT.md)
 
 ## 직원 PC 설치와 업데이트
 
