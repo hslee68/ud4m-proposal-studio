@@ -1,0 +1,18 @@
+{
+  "A": {
+    "file": "reference.pptx",
+    "sha256": "cac75c6bb98ae097b7439f992f41194932c838f0167322d8d3b6e5825740b357"
+  },
+  "B": {
+    "file": "type-b.pptx",
+    "sha256": "b3ad4c97cfe05b5d3c9ce5a85b6661b6473040b33ca9ad663d25399d31755ca1"
+  },
+  "B-orange": {
+    "file": "type-b-orange.pptx",
+    "sha256": "169301ee7bfbcea36f5a13f014a70937bd6d2caf061576435e6ce04a564237c7"
+  },
+  "C": {
+    "file": "type-c.pptx",
+    "sha256": "5b8a8a00f1bd2bd79743980e7e409b63e1fda6154716ed7c5b4496668164b2ee"
+  }
+}
