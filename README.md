@@ -1,12 +1,12 @@
-# UD4M Proposal Studio 15.0.1
+# UD4M Proposal Studio 15.1.0
 
-[직원용 제작 프롬프트](PROMPT.md)
+[직원용 설치 및 한 글자 사용법](PROMPT.md)
 
 ## 직원 PC 설치와 업데이트
 
 Git과 Codex CLI가 있는 Windows에서 압축을 풀고 Setup-GitHub-Windows.cmd를 실행한다. 기존 GitHub 설치도 같은 파일을 다시 실행해 업데이트한다. 자동 업데이트를 전제로 하지 않는다. 설치 후 Codex를 완전히 종료하고 다시 열어 새 채팅에서 플러그인 스킬을 선택한다.
 
-> $ud4m-proposal-studio:ppt 첨부 자료를 Type C로 제작해줘. 원본 복제와 최종 검수 결과를 알려줘.
+> $ud4m-proposal-studio:ppt C
 
 제작에는 Python 3와 lxml이 필요하다. Codex 제공 환경에서 먼저 확인한다. PowerPoint에서 같은 모양을 보려면 Pretendard 글꼴을 설치한다. 별도 설치한 예전 개인용 ppt 스킬과 구분한다.
 

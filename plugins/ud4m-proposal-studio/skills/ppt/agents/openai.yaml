@@ -1,8 +1,8 @@
 interface:
   display_name: "PPT · UD4M 제안서 제작"
-  short_description: "발주처 CI와 사업별 이미지를 적용하는 UD4M 제안서"
+  short_description: "자료를 첨부하고 A, B, B-orange, C 중 하나만 입력하세요. 기본은 A입니다."
   icon_large: "./assets/preview.png"
-  default_prompt: "$ud4m-proposal-studio:ppt 첨부 자료를 Type A 원본에서 복제하고 검수한 편집형 로컬 PPTX로 제작해줘."
+  default_prompt: "$ud4m-proposal-studio:ppt"
   brand_color: "#1476FF"
 policy:
   allow_implicit_invocation: true

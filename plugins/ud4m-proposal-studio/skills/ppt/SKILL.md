@@ -1,11 +1,18 @@
 ---
 name: ppt
-description: "Create a presentation using the PPT · UD4M 제안서 제작 template and its retained reference file. Use when the user selects this template, names PPT · UD4M 제안서 제작, or explicitly invokes $ppt. 유디포엠의 사업·연구개발 제안서를 만들거나 UD4M PPT 01로 정리할 때 사용한다. 첨부 자료에서 발주처를 판별해 공식 CI·로고 색과 사업별 사진을 적용한다. 기본 Type A, 레퍼런스 7번 Type B Gradient Pitch, 국내 연구제안서 Type C Research Blocks를 지원한다. 공통 타이포그래피, 목차, 장별 간지, 머리글과 바닥글, 자동 쪽 번호, 시연 영상 자리 및 편집형 차트를 유지한다."
+description: "When this skill is selected, A, B, B-orange or C alone requests a deck from the attached material. Create a presentation using the PPT · UD4M 제안서 제작 template and its retained reference file. Use when the user selects this template, names PPT · UD4M 제안서 제작, or explicitly invokes $ppt. 유디포엠의 사업·연구개발 제안서를 만들거나 UD4M PPT 01로 정리할 때 사용한다. 첨부 자료에서 발주처를 판별해 공식 CI·로고 색과 사업별 사진을 적용한다. 기본 Type A, 레퍼런스 7번 Type B Gradient Pitch, 국내 연구제안서 Type C Research Blocks를 지원한다. 공통 타이포그래피, 목차, 장별 간지, 머리글과 바닥글, 자동 쪽 번호, 시연 영상 자리 및 편집형 차트를 유지한다."
 ---
 
 # PPT · UD4M 제안서 제작
 
-## 필수 제작 절차 v15.0.1
+## 짧은 요청 처리
+
+- 사용자가 이 플러그인 스킬을 선택한 상태에서 자료와 함께 A, B, B-orange, C 중 하나만 보내면 즉시 해당 타입의 편집형 PowerPoint를 제작한다. 대소문자, Type 또는 타입 접두사, B 오렌지 표기를 허용한다. 본문 속 사업 대안 A~D나 파일명은 타입 지시로 해석하지 않는다.
+- 스킬과 자료만 보낸 경우 기본 A를 사용한다. 사용자가 명시한 타입이 기본값보다 우선한다. 현재 첨부 또는 명확히 지정된 기존 자료를 사용한다. 자료도 주제도 없을 때만 자료나 주제를 짧게 요청한다. 사용법 질문은 제작 요청으로 처리하지 않는다.
+- 긴 프롬프트를 요구하지 않는다. 목적과 독자를 자료에서 파악해 페이지 수와 정보량을 조절하고 근거 없는 수치나 사례를 추가하지 않는다. 발주처 색상과 주제에 맞는 이미지를 적용한다. 예시 문구와 사진을 교체하고 텍스트, 도형, 표, 차트를 개별 편집 가능하게 유지한다.
+- 모든 짧은 요청에도 아래 복제, 목차, 간지, 공통 규격, 검수, 파일 전달 규칙을 전부 적용한다. 작업 전에 설치본 버전을 확인한다. 제작 완료 후에는 파일 링크와 실제 검사 결과를 간결하게 전달한다.
+
+## 필수 제작 절차 v15.1.0
 
 제안서, 분석 보고서, 일반 발표자료에 동일하게 적용한다. ChatGPT Spaces 자료는 입력으로 읽을 수 있다. 빈 Spaces 발표자료를 생성하거나 그 링크나 PDF로 최종 PPTX를 대체하지 않는다. 로컬 파일을 생성할 수 없거나 편집 도구가 원본 구조를 잃으면 중단하고 원인을 알린다.
 

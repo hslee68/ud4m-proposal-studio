@@ -1,11 +1,16 @@
-# UD4M PPT 직원용 요청문
+# UD4M PPT 한 글자로 요청하기
 
-아래 문구에서 Type A를 원하는 타입으로 바꾼다. Type B, Type B-orange, Type C도 지원한다. 자료를 첨부하고 새 채팅에서 플러그인 스킬을 선택한다.
+1. Git과 Codex CLI가 있는 Windows PC에서 [최신 ZIP](https://github.com/hslee68/ud4m-proposal-studio/archive/refs/heads/main.zip)을 내려받아 압축을 풀고 Setup-GitHub-Windows.cmd를 실행하세요. 기존 GitHub 설치자는 갖고 있는 같은 파일을 다시 실행해도 됩니다.
+2. 설치 목록에서 15.1.0 이상인지 확인하고 Codex를 완전히 종료한 뒤 다시 여세요.
+3. 새 채팅에서 자료를 첨부하고 스킬 목록에서 ud4m-proposal-studio:ppt를 선택한 뒤 원하는 문자만 입력하세요.
 
-~~~text
-$ud4m-proposal-studio:ppt
-첨부 자료를 Type A로 제작해줘. 분량은 내용에 맞춰 정하고, 자료에 없는 수치나 사례는 만들지 마.
-설치된 플러그인의 버전과 원본 파일을 확인하고 template.py start로 원본 PPTX를 복제해 편집해줘. ChatGPT Spaces에서 새로 만들지 마.
-원본의 마스터, 제목 위계, 행간, 로고, 목차, 간지, 머리글, 바닥글, 페이지 번호와 마지막 장을 유지해줘. 예시 문구와 이미지는 실제 주제에 맞게 교체하고 텍스트와 도표는 편집 가능하게 해줘.
-template.py export와 check를 통과한 로컬 PPTX를 전 장 렌더링해 검수하고, 파일 링크와 함께 플러그인 버전, 원본 파일명, 검사 결과를 알려줘. 복제나 검사가 실패하면 대체본을 만들지 말고 실패한 단계와 이유를 알려줘.
-~~~
+| 입력 | 결과 |
+|---|---|
+| A | 기본 사업 제안서 |
+| B | 그라데이션 발표형 |
+| B-orange | B 오렌지 버전 |
+| C | 연구 제안서 |
+
+스킬 선택 예시 — `$ud4m-proposal-studio:ppt B`
+
+스킬을 선택하고 타입을 생략하면 A입니다. 자료가 없으면 주제를 함께 적어 주세요. 원본 복제와 검수 후 편집 가능한 PPTX를 받습니다. [설치 도움말](README.md)
