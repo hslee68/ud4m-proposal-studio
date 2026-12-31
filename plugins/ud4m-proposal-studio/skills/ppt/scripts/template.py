@@ -4,7 +4,7 @@ from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
 from posixpath import dirname, basename, join, normpath
 from lxml import etree as ET
-import check_ud4m, check_spacing, check_type_b
+import typography, check_ud4m, check_spacing, check_type_b
 
 BASE = Path(__file__).resolve().parents[1]
 TEMPLATES = json.loads((BASE/'common/templates.json').read_text(encoding='utf-8'))
@@ -166,6 +166,8 @@ def inspect(kind,path,strict=True):
     print('PASS',kind,'origin + geometry' if strict else 'geometry only',len(keys))
 def check(kind,path,strict=True):
     inspect(kind,path,strict)
+    if strict:
+        with ZipFile(source(kind)) as orig:typography.process(path,source(kind),slides(orig))
     if kind.startswith('B'):check_type_b.check(path)
     if check_ud4m.check(path):raise ValueError('Common checks failed')
 def main():
@@ -179,14 +181,12 @@ def main():
     if a.action=='start':return start(a.kind,a.path)
     if a.action in ('audit','check'):return check(a.kind,a.path,a.action=='check')
     if not a.output or a.output.suffix.lower()!='.pptx' or a.output.exists():cli.error('New output.pptx required')
-    inspect(a.kind,a.path)
     with tempfile.TemporaryDirectory() as d:
         tmp=Path(d)/'checked.pptx'
-        if check_spacing.run(a.path,tmp):raise ValueError('Spacing or closing failed')
+        with ZipFile(source(a.kind)) as orig:typography.process(a.path,source(a.kind),slides(orig),tmp)
         check(a.kind,tmp)
         with tmp.open('rb') as inp,a.output.open('xb') as out:shutil.copyfileobj(inp,out)
     print('EXPORTED',a.output)
 if __name__=='__main__':
     try:main()
     except (ValueError,KeyError,OSError) as e:sys.exit(str(e))
-
